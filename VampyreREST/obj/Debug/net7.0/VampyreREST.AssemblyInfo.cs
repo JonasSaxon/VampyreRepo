@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VampyreREST")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3bd28d480728f3a5d22695c1b4f0300c4c91727")]
 [assembly: System.Reflection.AssemblyProductAttribute("VampyreREST")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VampyreREST")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
