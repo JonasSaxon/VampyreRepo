@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "K:\\Repos\\VampyreRepo\\VampyreREST\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A65231E4-7003-49BE-B15D-83C20B8DC1BF}|VampyreREST.csproj|k:\\repos\\vampyrerepo\\vampyrerest\\vampyrerest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A65231E4-7003-49BE-B15D-83C20B8DC1BF}|VampyreREST.csproj|solutionrelative:vampyrerest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E94D4B25-1251-45D7-994A-C47DA8C42A8F}|..\\vampyrereactTS\\vampyrereactts.esproj|k:\\repos\\vampyrerepo\\vampyrereactts\\vampyrereactts.esproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A65231E4-7003-49BE-B15D-83C20B8DC1BF}|VampyreREST.csproj|k:\\repos\\vampyrerepo\\vampyrerest\\vampyrerest.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A65231E4-7003-49BE-B15D-83C20B8DC1BF}|VampyreREST.csproj|solutionrelative:vampyrerest.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E94D4B25-1251-45D7-994A-C47DA8C42A8F}|..\\vampyrereactTS\\vampyrereactts.esproj|k:\\repos\\vampyrerepo\\vampyrereactts\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E94D4B25-1251-45D7-994A-C47DA8C42A8F}|..\\vampyrereactTS\\vampyrereactts.esproj|k:\\repos\\vampyrerepo\\vampyrereactts\\public\\robots.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VampyreREST",
+              "DocumentMoniker": "K:\\Repos\\VampyreRepo\\VampyreREST\\VampyreREST.csproj",
+              "RelativeDocumentMoniker": "VampyreREST.csproj",
+              "ToolTip": "K:\\Repos\\VampyreRepo\\VampyreREST\\VampyreREST.csproj",
+              "RelativeToolTip": "VampyreREST.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-08T15:39:32.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "vampyrereactts",
+              "DocumentMoniker": "K:\\Repos\\VampyreRepo\\vampyrereactTS\\vampyrereactts.esproj",
+              "RelativeDocumentMoniker": "..\\vampyrereactTS\\vampyrereactts.esproj",
+              "ToolTip": "K:\\Repos\\VampyreRepo\\vampyrereactTS\\vampyrereactts.esproj",
+              "RelativeToolTip": "..\\vampyrereactTS\\vampyrereactts.esproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-11-08T15:39:12.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VampyreREST",
+              "DocumentMoniker": "K:\\Repos\\VampyreRepo\\VampyreREST\\VampyreREST.csproj",
+              "RelativeDocumentMoniker": "VampyreREST.csproj",
+              "ToolTip": "K:\\Repos\\VampyreRepo\\VampyreREST\\VampyreREST.csproj",
+              "RelativeToolTip": "VampyreREST.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-08T15:38:57.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{7bbe0196-eb79-4317-9140-30d7c7376db3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "README.md",
+              "DocumentMoniker": "K:\\Repos\\VampyreRepo\\vampyrereactTS\\README.md",
+              "RelativeDocumentMoniker": "..\\vampyrereactTS\\README.md",
+              "ToolTip": "K:\\Repos\\VampyreRepo\\vampyrereactTS\\README.md",
+              "RelativeToolTip": "..\\vampyrereactTS\\README.md",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2024-11-08T15:35:24.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "robots.txt",
+              "DocumentMoniker": "K:\\Repos\\VampyreRepo\\vampyrereactTS\\public\\robots.txt",
+              "RelativeDocumentMoniker": "..\\vampyrereactTS\\public\\robots.txt",
+              "ToolTip": "K:\\Repos\\VampyreRepo\\vampyrereactTS\\public\\robots.txt",
+              "RelativeToolTip": "..\\vampyrereactTS\\public\\robots.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-11-08T15:35:24.493Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
